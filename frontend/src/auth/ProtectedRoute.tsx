@@ -1,7 +1,6 @@
 import { Navigate, Outlet } from "react-router";
 import { authClient } from "../lib/auth.client";
 
-
 const ProtectedRoute = () => {
   const { data: session, isPending } = authClient.useSession();
 
@@ -10,9 +9,11 @@ const ProtectedRoute = () => {
   }
 
   if (!session) {
-    return <Navigate to="/signup" replace />;
+    // replace handle when user is not authenticated, redirect to signup page
+    return <Navigate to="/signin" replace />;
   }
 
+  // outlet here is used to render the child routes of this protected route. If the user is authenticated, it will render the child components.
   return <Outlet />;
 };
 
