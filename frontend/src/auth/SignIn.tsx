@@ -31,7 +31,7 @@ const SignIn = () => {
       }
 
       await refetch(); // updates the same store ProtectedRoute reads
-      navigate("/dashboard", { replace: true });
+      navigate("/rootwise", { replace: true });
     } catch {
       setError("Unable to connect to the server. Please try again.");
     } finally {

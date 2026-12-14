@@ -29,7 +29,7 @@ const SignUp = () => {
         return;
       }
 
-      navigate("/dashboard");
+      navigate("/rootwise");
     } catch {
       setError("Unable to connect to server. Please try again.");
     } finally {

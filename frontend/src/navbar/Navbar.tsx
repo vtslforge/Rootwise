@@ -11,7 +11,7 @@ const Navbar = () => {
   }
 
   return (
-    <nav className="fixed inset-x-0 top-0 flex h-12 items-center justify-between border-b bg-amber-200 px-4">
+    <nav className="fixed inset-x-0 top-0 flex h-12 items-center justify-between bg-red-700 px-4">
       {isPending ? (
         "loading"
       ) : session ? (
